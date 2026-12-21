@@ -64,7 +64,13 @@ As sínteses abaixo são paráfrases das respostas efetivamente obtidas no Gemin
 ## Materiais de estudo
 
 - [Mapa mental interativo — visão integrada de automação de dados](https://notebook.google.com/notebook/1732a4b1-d637-4446-a4b6-577bc386a959/artifact/c1a239c3-2676-414f-ad22-e93420c0e4fc): relaciona ETL/ELT, pandas, Airflow e scikit-learn.
-- A apresentação de slides foi solicitada no Estúdio para revisar o mesmo tema em sequência didática. Os materiais iniciais foram gerados com as cinco fontes originais, antes da inclusão do PDF complementar.
+- [Apresentação completa — Pipelines Robustos de Dados e ML (11 slides)](https://notebook.google.com/notebook/1732a4b1-d637-4446-a4b6-577bc386a959/artifact/3fd45740-71c9-4b15-b71a-aea2d9b43f7a): revisa o mesmo tema em sequência didática. Ambos os materiais foram gerados com as cinco fontes originais, antes da inclusão do PDF complementar.
+
+### Mapa mental expandido
+
+![Mapa mental expandido](https://github.com/user-attachments/assets/325928c4-6aa5-4f30-94f0-10d81a2b305e)
+
+Os materiais estão disponíveis pelos links acima. A exportação dos arquivos originais não foi confirmada; as capturas abaixo demonstram o conteúdo gerado no Notebook.
 
 ## Reflexão sobre o aprendizado
 
@@ -73,8 +79,20 @@ O notebook demonstra que a IA pode organizar conteúdos técnicos e produzir exp
 Nenhum conjunto de dados privado foi utilizado. Os exemplos do chat são hipotéticos e não representam uma implantação real. O projeto foi elaborado com auxílio de ferramentas de IA e deve ser revisado antes de ser usado como referência técnica.
 
 
-## Evidência visual do chat
+## Evidências do chat
 
-Pergunta 4 — trecho da resposta com a citação aberta do artigo selecionado.
+### Pergunta 2 — citação aberta do scikit-learn
 
-<img width="925" height="738" alt="clipboard" src="https://github.com/user-attachments/assets/6b91f6c6-9d18-499c-a2bd-66e8a7ad1dde" />
+<img width="1889" height="1339" alt="clipboard" src="https://github.com/user-attachments/assets/351cc31e-bd93-4afb-b3e9-df7df0459f88" />
+
+
+### Pergunta 3 — citação aberta da documentação do Airflow
+
+<img width="1889" height="1339" alt="clipboard" src="https://github.com/user-attachments/assets/623eb693-3907-4814-8920-29e0cba808b2" />
+
+
+## Evidência da apresentação
+
+Slide 9 — síntese de um pipeline completo. As miniaturas na lateral mostram os 11 slides gerados pelo Notebook.
+
+<img width="2698" height="1912" alt="clipboard" src="https://github.com/user-attachments/assets/dcbd7458-72f3-4415-a5b2-abd394f02c7c" />
