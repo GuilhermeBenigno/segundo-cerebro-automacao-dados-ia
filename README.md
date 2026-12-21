@@ -68,9 +68,13 @@ As sínteses abaixo são paráfrases das respostas efetivamente obtidas no Gemin
 
 ### Mapa mental expandido
 
-![Mapa mental expandido](https://github.com/user-attachments/assets/325928c4-6aa5-4f30-94f0-10d81a2b305e)
+![Mapa mental expandido](mapa_mental_captura.png)
 
-Os materiais estão disponíveis pelos links acima. A exportação dos arquivos originais não foi confirmada; as capturas abaixo demonstram o conteúdo gerado no Notebook.
+**Arquivos disponíveis no repositório:**
+
+- [Apresentação em PDF — arquivo original exportado pelo Gemini Notebook](Pipelines_Robustos_de_Dados_e_ML.pdf).
+- [Mapa mental em PNG — captura do mapa expandido](mapa_mental_captura.png). A exportação nativa do mapa não pôde ser confirmada; por isso, foi usada uma captura real do artefato interativo, convertida para PNG sem alterar seu conteúdo.
+- Os prints das citações estão incorporados à seção de evidências deste README.
 
 ## Reflexão sobre o aprendizado
 
@@ -83,16 +87,14 @@ Nenhum conjunto de dados privado foi utilizado. Os exemplos do chat são hipoté
 
 ### Pergunta 2 — citação aberta do scikit-learn
 
-<img width="1889" height="1339" alt="clipboard" src="https://github.com/user-attachments/assets/351cc31e-bd93-4afb-b3e9-df7df0459f88" />
-
+![Chat com citação do scikit-learn](https://github.com/user-attachments/assets/351cc31e-bd93-4afb-b3e9-df7df0459f88)
 
 ### Pergunta 3 — citação aberta da documentação do Airflow
 
-<img width="1889" height="1339" alt="clipboard" src="https://github.com/user-attachments/assets/623eb693-3907-4814-8920-29e0cba808b2" />
-
+![Chat com citação do Airflow](https://github.com/user-attachments/assets/623eb693-3907-4814-8920-29e0cba808b2)
 
 ## Evidência da apresentação
 
 Slide 9 — síntese de um pipeline completo. As miniaturas na lateral mostram os 11 slides gerados pelo Notebook.
 
-<img width="2698" height="1912" alt="clipboard" src="https://github.com/user-attachments/assets/dcbd7458-72f3-4415-a5b2-abd394f02c7c" />
+![Slide 9](https://github.com/user-attachments/assets/dcbd7458-72f3-4415-a5b2-abd394f02c7c)
